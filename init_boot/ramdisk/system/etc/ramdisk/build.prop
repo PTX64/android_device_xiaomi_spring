@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.brand=Redmi
+ro.product.bootimage.device=spring
+ro.product.bootimage.manufacturer=Xiaomi
+ro.product.bootimage.model=spring
+ro.product.bootimage.name=spring_global
+ro.product.bootimage.cert=spring
+ro.product.bootimage.marketname=spring
+ro.bootimage.build.date=Tue Feb 10 11:14:57 CST 2026
+ro.bootimage.build.date.utc=1770693297
+ro.bootimage.build.fingerprint=Redmi/spring_global/spring:14/UKQ1.250213.001/OS3.0.3.0.WOUMIXM:user/release-keys
+ro.bootimage.build.id=UKQ1.250213.001
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=OS3.0.3.0.WOUMIXM
+ro.bootimage.build.version.release=14
+ro.bootimage.build.version.release_or_codename=14
+ro.bootimage.build.version.sdk=34
+# end of file
+
